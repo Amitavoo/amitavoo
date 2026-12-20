@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="64" viewBox="0 0 1040 64" role="img" aria-label="Amitava Mondal portfolio">
+<defs><linearGradient id="a"><stop stop-color="#53e4f5"/><stop offset=".5" stop-color="#ac83ff"/><stop offset="1" stop-color="#f45199"/></linearGradient></defs>
+<rect x="1" y="1" width="1038" height="62" rx="7" fill="#0a1220" stroke="#263b55"/>
+<path d="M20 49H1020" stroke="url(#a)" stroke-width="2"/>
+<text x="22" y="32" font-family="monospace" font-size="16" font-weight="bold" fill="#edf4ff">AMITAVA MONDAL</text>
+<text x="1018" y="32" text-anchor="end" font-family="monospace" font-size="14" fill="#53e4f5">AI  /  DESIGN  /  DEVELOPMENT</text>
+</svg>

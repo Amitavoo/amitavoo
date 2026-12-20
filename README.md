@@ -1,49 +1,102 @@
-# 👋 Hi, I'm Amitava Mondal  
+<div align="center">
+  <img src="./assets/hero.png" alt="Amitava Mondal — AI, machine learning and UI/UX portfolio, with an anime portrait" width="100%" />
+</div>
 
-🚀 **AI Enthusiast | CSE (AI) Undergraduate | UI/UX Designer | Future AI Engineer 
+<details>
+  <summary><code>VIEW ASCII PORTRAIT STUDY</code></summary>
+  <br />
+  <img src="./assets/portrait-ascii.gif" alt="Animated ASCII rendering of the portrait" width="100%" />
+</details>
 
----
+<br />
 
-## 🧠 About Me  
+<img src="./assets/section-01.svg" alt="01 About me" width="100%" />
 
-I'm **Amitava Mondal**, a **Computer Science Engineering (AI specialization)** student from **West Bengal, India** 🇮🇳.  
-I am deeply passionate about **Artificial Intelligence**, **Human-Centric UI/UX**, and **building real-world tech solutions** that blend logic with creativity.
+I'm **Amitava Mondal**, a B.Tech Computer Science Engineering student specializing in AI, from West Bengal, India. I enjoy exploring artificial intelligence, human-centered UI/UX, and building projects that combine technical ideas with visual design.
 
-🎯 My long-term goal is to become a **top-tier AI Engineer** and secure a role at one of the leading ai compainies, starting from a **tier-3 college**—purely through skill, consistency, and execution.
+- **Currently focused on** machine learning, full-stack development and preparing for Google Summer of Code.
+- **Long-term goal** to grow into an AI engineer working on real-world products.
+- **Away from the keyboard** I enjoy fitness and the discipline of consistent training.
 
----
+> I approach AI projects the way I approach training — with structure, discipline and consistency.
 
-## 🎓 Education  
+<br />
 
-- 🎓 **B.Tech in Computer Science Engineering (AI Specialization)**
-- 📍 India  
-- 📚 Actively preparing for:
-  - Google Summer of Code (GSoC)
-  - Industry-ready AI & Full-Stack skills
+<img src="./assets/section-02.svg" alt="02 Project gallery" width="100%" />
 
-## 🚀 Featured Projects  
+## Selected projects
 
-### 📊 **Disease Prediction System (ML)**  
-- Built using Jupyter Notebook  
-- Focused on real-world healthcare application  
-- End-to-end ML pipeline understanding  
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Amitavoo/AIUN-Attention-is-all-u-need"><img src="./assets/project-01.png" alt="Transformer architecture illustration" width="100%" /></a>
+      <p><code>01 / DEEP LEARNING</code></p>
+      <h3><a href="https://github.com/Amitavoo/AIUN-Attention-is-all-u-need">Attention Is All U Need</a></h3>
+      <p>A from-scratch Transformer implementation covering tokenization, attention, encoder-decoder stacks, training and evaluation.</p>
+      <p><code>Python</code> · <code>Transformers</code></p>
+      <a href="https://github.com/Amitavoo/AIUN-Attention-is-all-u-need">↗ View repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Amitavoo/End-to-end-ML-Movie-recommendation-system"><img src="./assets/project-02.png" alt="Movie recommendation illustration" width="100%" /></a>
+      <p><code>02 / RECOMMENDATION</code></p>
+      <h3><a href="https://github.com/Amitavoo/End-to-end-ML-Movie-recommendation-system">Movie Recommender</a></h3>
+      <p>A content-based movie recommendation app with search and movie details, using TF-IDF, FastAPI, Streamlit and the TMDB API.</p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>Streamlit</code></p>
+      <a href="https://github.com/Amitavoo/End-to-end-ML-Movie-recommendation-system">↗ View repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Amitavoo/AnimeRewards"><img src="./assets/project-03.png" alt="Motion interface illustration" width="100%" /></a>
+      <p><code>03 / MOTION UI</code></p>
+      <h3><a href="https://github.com/Amitavoo/AnimeRewards">AnimeRewards</a></h3>
+      <p>An interactive UI component exploring motion design and animation for React interfaces.</p>
+      <p><code>JavaScript</code> · <code>React</code> · <code>GSAP</code></p>
+      <a href="https://github.com/Amitavoo/AnimeRewards">↗ View repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Amitavoo/Breast-cancer-prediction"><img src="./assets/project-04.png" alt="Machine learning workflow illustration" width="100%" /></a>
+      <p><code>04 / APPLIED ML</code></p>
+      <h3><a href="https://github.com/Amitavoo/Breast-cancer-prediction">Breast Cancer Prediction</a></h3>
+      <p>A machine learning project exploring prediction in a healthcare dataset.</p>
+      <p><code>Python</code> · <code>Machine Learning</code></p>
+      <a href="https://github.com/Amitavoo/Breast-cancer-prediction">↗ View repository</a>
+    </td>
+  </tr>
+</table>
 
----
-## 🏋️‍♂️ Personal Strengths  
+<p align="center"><a href="https://github.com/Amitavoo?tab=repositories">Explore all repositories ↗</a></p>
 
-- 💪 Sporty & fitness-oriented (high discipline)  
-- 🧠 Strategic thinker with long-term vision  
-- 🔁 Consistent learner with execution mindset  
-- 🧩 Strong problem-solving ability  
+<br />
 
-## ⚡ Fun Fact  
+<img src="./assets/section-03.svg" alt="03 Tech stack" width="100%" />
 
-> I design AI systems the way I train my body — **discipline, structure, and long-term consistency.**
+<img src="./assets/tech-stack.svg" alt="Languages, AI and ML tools, and design and web tools" width="100%" />
 
----
+<br />
 
-⭐ *If you like my work, consider starring my repositories and following my journey!*
+<img src="./assets/section-04.svg" alt="04 GitHub activity" width="100%" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Amitavoo&amp;theme=tokyonight" alt="GitHub contribution activity" width="100%" />
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Amitavoo&amp;theme=tokyonight" alt="GitHub repository statistics" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Amitavoo&amp;theme=tokyonight" alt="Languages across repositories" width="48%" />
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=Amitavoo&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" width="70%" />
+</div>
 
+<br />
+
+<img src="./assets/section-05.svg" alt="05 Connect" width="100%" />
+
+<div align="center">
+  <p>Let's connect and share ideas about AI, design and development.</p>
+  <a href="https://github.com/Amitavoo">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/amitavoo/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/amitavoo/">Instagram</a>
+</div>
+
+<br />
+
+<img src="./assets/footer.svg" alt="Amitava Mondal — AI, design and development" width="100%" />
